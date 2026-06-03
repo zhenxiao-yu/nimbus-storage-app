@@ -230,7 +230,7 @@ Notes:
 
 ## License
 
-MIT © [Mark Yu](https://m4rkyu.com)
+Released under the [MIT License](LICENSE).
 
 ## Acknowledgements
 
